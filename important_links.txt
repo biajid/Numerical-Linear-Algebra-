@@ -3761,8 +3761,751 @@ https://web.maths.unsw.edu.au/~mclean/Python_Lessons/index.html
 Julia Lesson UNSW
 https://web.maths.unsw.edu.au/~mclean/Julia_Lessons/index.html
 
+Machine Learning Lecture Notes
+https://3d.bk.tudelft.nl/courses/geo5017/lectures.html
+
+Good Math cs stat background
+https://3d.bk.tudelft.nl/courses/geo1001/les/
+
+Partial Differential Equation slides and notes
+https://archive.math.arizona.edu/kglasner/math456.html
+
+Asymptotic Methods and Perturbation Theory
+https://archive.math.arizona.edu/kglasner/math587.html
+
+Asymtototic Method Note
+https://personal.math.ubc.ca/~ward/teaching/math550.html
+
+Good Handwritten Math Notes
+https://personal.math.ubc.ca/~ward/teaching/
+https://personal.math.ubc.ca/~ward/teachold.html
+
+Statistical Computing
+https://people.stat.sc.edu/hansont/stat740/stat740.html
+
+Good Computational Statistics
+https://people.stat.sc.edu/hansont/
+
+Mohri Machine Learning Slides
+https://cs.nyu.edu/~mohri/ml14/
+
+Mathematics For AI
+https://walterbabyrudin.github.io/course.html
+
+Good Abstract Linear Algebra
+https://palmer.wellesley.edu/~aschultz/w10/math416/coursenotes.html
+
+Some good math
+https://palmer.wellesley.edu/~aschultz/teaching.html
+
+Abstract Linear Algebra with video and note
+https://felixleditzky.info/teaching/FT21/MATH416_linear_algebra.html#lectures
+
+Quantum Computation and Quantum Communication
+https://felixleditzky.info/#teaching
+
+Good Physics and Math with linear vector
+https://www.homepages.ucl.ac.uk/~ucanfkr/teaching.html
+
+Sayan Mukharjee Math Duke Probability and Statistics
+https://www2.stat.duke.edu/~sayan/Courses.html
+
+System Programming In Rust Professor Bindel Cornell
+https://www.cs.cornell.edu/courses/cs4414/2026fa/schedule.html
+
+System Programming in C++ Cornell
+https://www.cs.cornell.edu/courses/cs4414/2025fa/Schedule.htm
+
+Good Numerical and EE courses 
+https://users.tricity.wsu.edu/~hudson/Teaching/
+
+Good PDE and Analysis 
+https://www.math.ucdavis.edu/~hunter/
+
+Numerical Victor 
+https://njit.instructure.com/courses/32258
+PDE victor 
+https://njit.instructure.com/courses/32133
+
+Good Probability 
+https://www.math.purdue.edu/~stindel/teaching/ma416/ma416.html
+
+Very Good Mathematical Statistics Courses 
+https://www.math.purdue.edu/~stindel/teaching/teaching.html
+
+Differential Equation and Linear Algebra good slides
+https://www.math.purdue.edu/~stindel/teaching/ma262/ma262.html
+
+Numerical Optimization Lecture notes handwritten purdue
+https://www.math.purdue.edu/~zhan1966/teaching/574/2024/
+
+Linear Algebra With Proof Very good purdue
+https://www.math.purdue.edu/~zhan1966/teaching/353.html
+
+Real Analysis Analysis Purdue
+https://www.math.purdue.edu/~zhan1966/teaching/341.html
+
+Numerical Linear Algebra Good Slides
+https://www.cs.purdue.edu/homes/dgleich/cs515-2025/readings.html
+
+Numerical Method graduate purdue
+https://www.math.purdue.edu/~caiz/math514/
+
+Numerical Method for Partial Differential Equation Purdue
+https://www.math.purdue.edu/~caiz/math615/
+
+Good Math and Linear Proof 
+http://mcclendonmath.com/322.html
+
+Good Math
+http://mcclendonmath.com/teaching.html
+
+Good Math with Actuarial linear probability
+https://slavakargin.github.io/notes/
+
+Mathematics Note Lior
+https://personal.math.ubc.ca/~lior/teaching/
+
+Numerical Partial Differential Equation MIT
+https://math.mit.edu/icg/resources/teaching/18.336-spring2011/
+
+Optimization MIT
+https://ocw.mit.edu/courses/15-093j-optimization-methods-fall-2009/pages/lecture-notes/
+
+MIT Numerical Analysis
+https://github.com/mitmath/18335/tree/master/notes
+
+MIT Quantum Computation
+https://math.mit.edu/~shor/435-LN/
+
+Quantum Computing Berkely Good
+https://people.eecs.berkeley.edu/~vazirani/f04quantum/quantum.html
+
+Markov Chain Advanced 
+https://www.stat.berkeley.edu/~aldous/RWG/book.html
+
+MIT Complex Variable 
+https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/lecture-notes/
+
+Theory of Computation soon
+https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/pages/syllabus/
+
+Mathematical Software very good soon
+https://github.com/kedlaya/math157/tree/main/lectures
+
+Data Analysis With Python soon
+https://github.com/swnesbitt/ATMS-305/tree/master
+
+Data Analysis Python soon
+https://github.com/walkerke/geog30323/tree/main
+
+R census data 
+https://walker-data.com/census-r/index.html
+
+Python Data Analysis  Good soon
+https://walker-data.com/geog30323/schedule.html
+https://github.com/walkerke/geog30323-legacy
+
+Good Math Source 
+https://github.com/sagemathinc/cocalc/wiki/teaching
+
+
+Abstract Linear Algebra 
+https://nmd.web.illinois.edu/classes/2024/416/index.html
+
+Operating System Slides
+https://scis.uohyd.ac.in/~atulcs/COOS/Galvin-Silberschatz/
+
+Operating System Slides
+https://scis.uohyd.ac.in/~atulcs/COOS/Slides%20from%20Gary%20Nutt's%20Book/
+
+Operating System Georgia Tech
+https://cs3210.cc.gatech.edu/cal.html
+
+Operating System Thomas Andersen Slides
+https://homes.cs.washington.edu/~tom/Slides/slides.html
+
+Operating System slides
+https://userpages.cs.umbc.edu/jtang/archives/cs421.f19/lectures/
+
+Computer Architecture Slides
+https://userpages.cs.umbc.edu/jtang/cs411.s24/
+
+Matlab Njit good
+https://web.njit.edu/~matveev/Courses/Math240_Spring2005/math240.html
+
+University of Maryland Math Past Exams
+https://drive.google.com/drive/folders/1af26r_-KYfIz4IxsQOpKIsdGMDdpRbXo
+
+Numerical Computing Maryland 
+https://www.math.umd.edu/~mariakc/teaching.html
+
+Numerical Analysis Slides
+https://cmoakler.com/html/AMSC_CMSC_460.html
+
+Advanced Calculus / Real Analysis Note
+https://www.math.umd.edu/~mboyle/courses/410f12/
+
+Good Math 
+https://maths.nuigalway.ie/~rquinlan/teaching/
+
+Machine Learning Slides may be good
+https://github.com/zaferemreocak/machine-learning/tree/master/Lectures
+
+
+Stanford Encylopedia of Philosophy
+https://plato.stanford.edu/contents.html
+
+very good control system
+https://people.duke.edu/~hpgavin/SystemID/
+
+Some good computer science courses github
+https://github.com/PKUFlyingPig
+
+Computer Science Self Learning 
+https://csdiy.wiki/en/
+
+Partial Differential Equation Stanford
+https://web.stanford.edu/class/math220a/lecturenotes.html
+
+Numerical Partial Differential Equation Stanford
+https://web.stanford.edu/class/cs237d/
+
+Numerical Partial Differential Equation Stanford
+https://web.stanford.edu/class/cs237c/
+
+Machine Learning For Robotics Stanford
+https://web.stanford.edu/class/cs237b/
+
+Applied Math book
+https://sites.google.com/site/mchertkov/living-books/applied-math-book?authuser=0
+
+Applied Math Good Resource
+https://appliedmath.arizona.edu/core-course-notes-and-books
+
+Very good Numerical Mathematics and linear algebra soon
+https://jasoncantarella.com
+
+Very good computer algorithm classes with linear math
+http://cs-www.cs.yale.edu/homes/spielman/#teach
+
+data science python code examples
+https://github.com/Monojit-Chowdhury-AI/Data-Science-Projects
+
+Very good data science and linear algebra Graph Matrix
+http://cs-www.cs.yale.edu/homes/spielman/#teach
+
+Language and Automata 
+https://people.cs.nott.ac.uk/psztxa/g52mal/lecture-note-index.html
+
+Discrete Mathematics Advanced good
+https://people.cs.nott.ac.uk/psztxa/g52mc2/
+
+Lambda Calculus Computer Science Automata
+https://people.cs.nott.ac.uk/psztxa/g53pop/
+
+Computer Archietecture easy good
+https://people.cs.nott.ac.uk/psztxa/g51csa/
+
+Lean Theorem Proving Tutorial 
+https://github.com/UlrikBuchholtz/tutorial
+
+Interactive Linear Algebra
+https://ulrikbuchholtz.dk/ila/
+
+Advanced Language and Logic Seminar
+https://ulrikbuchholtz.dk/80-518-818/index.html
+
+Numerical Analysis Lecture CS professor
+https://www.cse.psu.edu/~b58/cse456/classnotes.html
+https://www.cse.psu.edu/~b58/cse550/classnotes.html
+
+Good Computational Electromagnetics Resource 
+https://www.lmn.pub.ro/~daniel/ElectromagneticModelingDoctoral/Books/
+https://www.lmn.pub.ro/~daniel/ElectromagneticModelingDoctoral/
+
+Math Gre Subject Test 
+https://sites.math.rutgers.edu/~iacoley/gre/
+
+Very good electromagnetics and computational electromagnetics
+https://empossible.net/academics/
+
+C++ CS 106b Stanford 
+https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1214/
+
+CS 101 Introduction to computing stanford
+https://web.stanford.edu/class/archive/cs/cs101/cs101.1176/index.html#schedule
+
+Stanford Data Science
+https://web.stanford.edu/class/datasci112/schedule.html
+
+Good Python Data Science Stanford Read soon
+https://web.stanford.edu/class/datasci112/lectures/
+
+Important :: Stanford Numerical Analysis Justin Solomon good
+https://graphics.stanford.edu/courses/cs205a-13-fall/schedule.html
+
+Important :: Python Reference Nick Stanford Very good teaching Professor 
+https://cs.stanford.edu/people/nick/py/
+
+Important :: Numerical Bindel Soon
+https://www.cs.cornell.edu/courses/cs4220/2023sp/schedule.html
+
+Sarah Guido Python Data Analysis Pycon
+https://github.com/sarguido?tab=repositories
+
+Few good machine Learning notes 
+https://perso.telecom-paristech.fr/bonald/Home_page.html
+
+Proof and Real Analysis Good Slides
+https://www.math.wustl.edu/~sk/math310.html
+
+Real Analysis Steven 
+https://www.math.wustl.edu/~sk/math4111.html
+
+Introduction to Lebsegue Integral
+https://www.math.wustl.edu/~sk/math4121.html
+
+Automata
+https://cs.uwaterloo.ca/~cbruni/CS241Resources/index.php
+
+Very good quantum mechanics, classical mechanics and other physics class note
+https://www.reed.edu/physics/faculty/wheeler/documents/
+
+Statistical Methods For Machine Learning Larry Wasserman very good advanced phd level
+https://www.stat.cmu.edu/~larry/=sml/
+
+
+Important :: Very good Principal component analysis good math 391
+https://labs.seas.wustl.edu/bme/raman/teaching.html
+
+Differential Geometry Notes Handwritten
+https://www.math.utsc.utoronto.ca/c63/
+
+Complex Variable Note
+https://www.math.utsc.utoronto.ca/c34/
+
+Trefethen Partial Differential Equations
+https://people.maths.ox.ac.uk/trefethen/pdectb.html
+
+Partial Differential Equation good
+https://www.math.iit.edu/~fass/461_handouts.html
+
+Numerical Linear Algebra Very Good
+https://www.math.iit.edu/~fass/477_577_handouts.html
+
+Very Good Numerical Mathematics 
+https://www.math.iit.edu/~fass/#Teaching
+
+Some good old mathematics 
+https://www.sci.brooklyn.cuny.edu/~mate/misc/
+
+Matrix Theory Chandra R Murthy IIT very good numerical linear algebra with video lesson
+https://ece.iisc.ac.in/~cmurthy/e2-212-matrix-theory-video-lectures-and-notes-2/
+
+
+Rutgers Differential Equation 
+https://math292-pretext-textbook.netlify.app/math292-textbook
+
+Rutgers Mathematical Analysis
+https://zhengchao-han-math.github.io/math412/Math412-Notes.html
+
+Rutgers Computer Science Courses: Algorithm, Java, Operating System, Computer Architecture, System Programming
+https://github.com/USMC1941?tab=repositories
+
+Gene Data Analysis 
+https://gdancik.github.io/CSC-315/notes/
+
+Computer Science Research Methods
+https://gdancik.github.io/CSC-450/notes/
+
+Gene Data Analysis DNA sequencing 
+https://physiology.med.cornell.edu/faculty/skrabanek/lab/angsd/schedule_2020/
+
+Bioinformatics Gene Data Analysis may be good
+https://ibi.vu.nl/teaching/mnw_2year/
+
+Bioinformatics Biostatistics R good data analysis
+https://cnsgenomics.com/data/teaching/
+
+Bioinformatics 
+https://www.ams.jhu.edu/~dan/550.435/
+
+
+Machine Learning Courses Stanford Very Good
+https://stanford.edu/~shervine/teaching/
+
+Machine Learning Read soon very good
+https://www.cs.cornell.edu/courses/cs3780/2026sp/#Schedule
+
+Applied Mathematics Partial Differential Equations Gilbert Strang
+https://ocw.mit.edu/courses/18-086-mathematical-methods-for-engineers-ii-spring-2006/video_galleries/video-lectures/
+
+Mathematical Modeling Slides
+https://blog.nus.edu.sg/matbwz/ma3264-mathematical-modeling-%ef%bc%88outline%ef%bc%89/
+
+Numerical Analysis with Partial Differential Equation
+https://blog.nus.edu.sg/matbwz/ma5233-computational-mathematics-%ef%bc%88detailed-course-outline-%ef%bc%89/
+
+Computer Security and Cryptography
+https://tau-foc-f19.wikidot.com/lectures
+
+Blockchain 
+https://blockchains-tau-s19.wikidot.com/lectures
+
+Python Partial Differential Equation Tutorial
+https://github.com/libigl/libigl-python-bindings/tree/main/tutorial
+
+Numerical Methods for Partial Differential Equation NYU
+https://math.nyu.edu/~goodman/teaching/NumericalMethodsII2024/MaterialsAssignments.html
+
+Numerical Methods for Partial Differential Equation
+https://math.nyu.edu/~goodman/teaching/NumericalMethodsII2016/resources.html
+https://math.nyu.edu/~goodman/teaching/NumMethII/resources.html
+
+scientific computing, numerical analysis, and stochastics nyu full
+https://math.nyu.edu/~goodman/teaching/
+
+Machine Learning Bible Amir and Arjun
+https://teaching-sepia.vercel.app/index.html
+
+AI Learning Map Amir
+https://teaching.amirhkarimi.com/
+
+Machine Learning Shai Ben good slides with book
+https://www.cs.huji.ac.il/~shais/IML2014.html
+
+Shai Ben Machine Learning 
+https://www.cs.huji.ac.il/~shais/teaching.html
+
+Machine Learning AI all course repository
+https://github.com/dair-ai/ML-YouTube-Courses
+
+Data Science and Machine Learning For Engineers very good soon
+https://dbdmg.polito.it/dbdmg_web/2025/data-science-and-machine-learning-for-engineering-applications-2/
+
+Very Good Data Science Courses
+https://dbdmg.polito.it/dbdmg_web/category/teaching/courses/
+
+Python Courses EU
+https://python-course.eu/
+
+Harvard Machine Learning and Data Science
+https://harvard-iacs.github.io/2021-CS109A/pages/schedule.html
+
+MIT Algorithms very good soon
+https://courses.csail.mit.edu/6.006/spring11/rec/
+
+MIT Python Very Good Soon
+https://py.mit.edu/spring26/calendar
+
+Computatational Deep learning MIT Manolis Kalis
+https://mit6874.github.io/
+
+Open Data Structure in several language
+https://opendatastructures.org/
+
+Jeff Algorithm Courses and Automata
+https://jeffe.cs.illinois.edu/
+
+Good Computational Biology courses and genetics with Algorithm
+https://bioinformatics.cs.vt.edu/~murali/teaching.html
+
+Group Theory In detail
+https://math.stanford.edu/~conrad/
+
+Game Theory IISC Very good
+https://gtl.csa.iisc.ac.in/gametheory/lecture.html
+
+Data Structure and Algorithm IISC
+https://gtl.csa.iisc.ac.in/dsa/dsa.html
+
+Parallel Computing IISC
+https://cds.iisc.ac.in/courses/ds-295-parallel-programming/
+
+Data Structure, Algorithm and Programming IISC
+https://cds.iisc.ac.in/courses/ds286/
+
+High Performance Parallel Computing IISC
+https://cds.iisc.ac.in/faculty/simmhan/SE292/
+
+Computer Science Books India
+https://github.com/dpnkrpl/HighlightedCS/tree/main
+
+Hands on Machine Learning 
+https://github.com/ageron/handson-ml3
+Machine Learning with Python
+https://github.com/ageron/handson-mlp
+
+Deep Learning with Tensorflow
+https://github.com/ageron/tf2_course
+
+Phylogenetics and Stochastic Process in Biology
+https://people.math.wisc.edu/~roch/evol-gen/index.html
+
+Linear Algebra and Optimization
+https://math345-textbook.github.io/frontmatter.html
+
+good probability and data science
+https://people.math.wisc.edu/~roch/teaching.html
+
+Computer Organization and Architecture Celements good
+http://alanclements.org/supplements.html
+
+Machine Learning Slides good
+https://chong-l.github.io/CSI436_536_26F.html
+
+Some Good Machine Learning
+https://github.com/SanDiegoMachineLearning/bookclub
+
+Applied Mathematics courses French and some english
+https://www.math.univ-paris13.fr/~duyckaer/enseignement.html
+
+Matrices Vectors and 3D linear algebra stevens good
+https://www.stevensmv3d.com/chapter-videos
+
+The Great Courses 
+https://annas-archive.pk/search?q=THE+GREAT+COURSES&check=1&page=1
+
+Complex analysis for physics
+https://phys.libretexts.org/Bookshelves/Mathematical_Physics_and_Pedagogy/Complex_Methods_for_the_Sciences_(Chong)
+
+Physics Quantum Mechanics Exam Question
+https://phyweb.physics.nus.edu.sg/~phyebg/index.php?page=tests
+
+Electronic Circuit Wen Chew good
+https://engineering.purdue.edu/wcchew/ece255s18/ece%20255%20s18%20latex%20pdf%20files/
+
+Good Electromagnetics 
+https://engineering.purdue.edu/wcchew/
+
+Optimization books and papers 
+https://convexoptimization.com/TOOLS/
+
+Model to Meaning statistical modeling regression
+https://marginaleffects.com/
+
+Matlab lots of good tutorial and books
+https://www.ee.hacettepe.edu.tr/~solen/Matlab/MatLab/
+
+Finite Element Analysis 
+https://web.mae.ufl.edu/nkim/
+https://web.mae.ufl.edu/nkim/
+
+Sebastian Machine Learning and Deep Learning
+https://sebastianraschka.com/teaching/
+
+Good Programming Coding Example
+https://github.com/wadehuber/codeexamples
+
+Physics 2 material
+https://web.archive.org/web/20050212092908/http://www.plus2physics.com/studymaterial.html
+
+Good Control Engineering and other Electrical 
+https://bisonacademy.com/index.html
+
+Adams C++ canada
+https://www.ece.uvic.ca/~frodo/cppbook/#lecture-slides
+
+Signal Processing Resources 
+https://mdadams.github.io/signal-processing-educational-resources/latest/
+
+good Electrical Engineering
+https://www.ece.uvic.ca/~frodo/teaching/
+
+Michigan University Electrical Engineering Free Book
+https://services.publishing.umich.edu/Books/Electrical-Engineering-Textbooks
+
+Programming For Data Science graduate
+https://github.com/yiboxu20/ProgrammingDS
+
+Data Science Box R
+https://datasciencebox.org/
+
+Dive Into Deep Learning Very Good Soon
+https://d2l.ai/
+
+Geometry very good analysis penn state
+https://sites.psu.edu/erchenko/lectures-math-497c/
+
+Real Analysis Alena Good Soon
+https://canvas.dartmouth.edu/courses/63341/assignments/syllabus
+
+Calculus on Manifold Alena Good
+https://canvas.dartmouth.edu/courses/61137
+
+Penn State Old Math Courses
+https://sgslogic.net/t20/courses/
+
+Penn State Mathematical Statistics very good
+https://sidvishwanath.com/stat319/resources/
+
+Experimental Design Statistics
+https://sidvishwanath.com/stat-6160/
+
+Siddarth statistics very good 
+https://sidvishwanath.com/teaching.html
+
+Real Analysis Videos Penn State 
+https://respitemath.com/math410/
+
+Good Penn State Math
+https://sites.google.com/view/zamora-math/teaching?authuser=0
+
+Geometry Basic Very Good
+https://www.maths.dur.ac.uk/users/anna.felikson/Geometry/Geometry25/
+
+Anton Petrunin Good Geometry
+https://github.com/anton-petrunin
+
+Geometry Sigmandur 
+https://www.matematik.lu.se/matematiklu/personal/sigma/
+
+Anton Petrunin Geometry paper and books rare 
+https://anton-petrunin.github.io/papers/
+
+Geometry Anna Durham University
+https://www.maths.dur.ac.uk/users/anna.felikson/
+
+
+Nanohub Electrical Engineering Quantum all courses
+https://nanohub.org/learnteach
+
+Quantum Science Quantum Mechanics Erika Good
+https://nanohub.org/resources/39707
+
+Cosmology Astrophysics
+https://www.lehigh.edu/~tiw419/files/
+
+David Tong Quantum Mechanics, Electrodynamics and other stuff very good physics math
+https://davidtong.org/teaching/
+
+Dexter Chua Cambridge math note
+https://dec41.user.srcf.net/notes/
+
+set theory good
+https://iep.utm.edu/set-theo/
+
+Very good electrical engineering control signal matlab
+https://web.engr.oregonstate.edu/~webbky/CourseMaterial.htm
+
+Data Science with Probability 
+https://grigory.us/data-science-class.html#lectures
+
+Complex analysis, signal and system very very good soon
+https://complextoreal.com/tutorials/
+
+Very Good Probability
+https://webapps.math.uci.edu/~rvershyn/teaching/
+
+Good Mathematics
+https://webapps.math.uci.edu/~rvershyn/teaching/teaching.html
+
+Good Statistical Learning and Machine Learning with Linear Algebra
+https://2prime.github.io/teaching/
+
+Statistics by David Cambridge and Inference estimation hypothesis testing and bit of linear models
+https://www.statslab.cam.ac.uk/Dept/People/djsteaching/teaching17.html
+
+Bayesian Statistics good David
+https://www.statslab.cam.ac.uk/Dept/People/djsteaching/2009/
+
+
+
+
+Good Differential Equation Review
+https://sites.psu.edu/erchenko/math-220-summary-of-lectures/
+
+Computational Physics soon python
+https://phys.libretexts.org/Bookshelves/Mathematical_Physics_and_Pedagogy/Computational_Physics_(Chong)
+
+Scientific Python soon
+https://lectures.scientific-python.org/
+
+Time Series full course R
+https://ionides.github.io/531w16/
+
+Good Probability Statistics and other stuff
+https://ionides.github.io/401f18/
+
+Good Mathematical Statistics and Probability
+https://web.ma.utexas.edu/users/gordanz/lecture_notes_page.html
+
+Statistical Forecasting 
+https://people.duke.edu/~rnau/411home.htm
+
+Good statistics Resources
+https://sites.google.com/site/jmzapatasite/resources
+Goo Quantum Mechanics
+https://sites.google.com/view/ahmetkeles/teaching?authuser=0
+
+Some Latex symbols 
+https://akizumifox.github.io/latex-math-habits/#en
+
+Good Mathematics with Geometry Rutgers
+https://sites.math.rutgers.edu/~cl1412/courses/537f/
+
+Rutgers Good Numerical Analysis
+https://sites.math.rutgers.edu/~falk/
+
+Real Analysis with Socratic Method Alex very good soon
+https://adam.math.hhu.de/g/alexkontorovich/realanalysisgame
+
+Lean Game Solver Socratic Method in Mathematics
+https://adam.math.hhu.de/
+
+Alex Rutgers Real analysis soon very good socratic method
+https://alexkontorovich.github.io/2025F311H/
+
+Alex Rutgers Mathematics Courses
+https://sites.math.rutgers.edu/~alexk/teaching.html
+
+Brac University computer science courses good for algorithm
+https://github.com/braculeaks
+
+Good C programming National University of Singapore
+https://www.comp.nus.edu.sg/~cs1020/4_misc/cs1010_lect.html
+
+National University of Singapore C Programming Very Good
+https://www.comp.nus.edu.sg/~cs1020/4_misc/cs1010_lect.html
+
+Java National University of Singapore
+https://nus-cs2030s.github.io/2526-s2/index.html
+
+Java National University of Singapore s1
+https://nus-cs2030s.github.io/2526-s1/index.html
+
+Python National University of Singapore
+https://sps.nus.edu.sg/python/
+
+
+
+Data Science and Machine Learning With Practical
+https://dbdmg.polito.it/dbdmg_web/2026/data-science-and-machine-learning-lab-2026-27/
+
+
+Linear algebra chandra murthy masters soon
+https://ece.iisc.ac.in/~cmurthy/e2-212-matrix-theory-video-lectures-and-notes-2/
+
+
+MIT C++
+https://ocw.mit.edu/courses/6-096-introduction-to-c-january-iap-2011/pages/lecture-notes/
+
 Matlab Video Lessons Very Good
 https://cs103.net/video-lectures/
 
+Math Video Lecture Collection 
+https://www.celsiuselements.com/math/
+
+Matlab Njit good
+https://web.njit.edu/~matveev/Courses/Math240_Spring2005/math240.html
 
 
+All the Statistics Very Good Probability Masters/Bachelors
+https://online.stat.psu.edu/statprogram/graduate-programs
+
+Calm code 
+https://calmcode.io/
+
+protocol explorer
+https://protocolexplorer.org/?p=http
